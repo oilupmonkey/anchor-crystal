@@ -1,19 +1,13 @@
 {
   "schemaVersion": 1,
-  "id": "crystaloptimizer",
+  "id": "herosanchoroptimizer",
   "version": "${version}",
-  "name": "Crystal Optimizer",
-  "description": "Automatically switches to end crystal after placing obsidian with no delay",
-  "authors": ["Crystal Optimizer"],
-  "contact": {},
+  "name": "Anchor + Crystal Optimizer",
+  "description": "Removes exploded anchors and hit end crystals on your screen without waiting for the server.",
+  "authors": ["HerobaneNair"],
   "license": "MIT",
-  "icon": "assets/crystaloptimizer/icon.png",
+  "icon": "assets/herosanchoroptimizer/icon.png",
   "environment": "client",
-  "entrypoints": { "client": ["com.crystaloptimizer.CrystalOptimizerClient"] },
-  "depends": {
-    "fabricloader": ">=0.19.3",
-    "fabric-api": "*",
-    "minecraft": "~26.2",
-    "java": ">=25"
-  }
+  "entrypoints": { "client": ["hero.bane.herosanchoroptimizer.HerosAnchorOptimizer"] },
+  "depends": { "fabricloader": ">=0.19.3", "fabric-api": "*", "minecraft": "~26.2", "java": ">=25" }
 }
